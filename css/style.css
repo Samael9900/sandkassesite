@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&display=swap");
+
+body {
+  text-align: center;
+  background-color: #242232;
+}
+
+h1,
+h2 {
+  color: #f5e09e;
+  font-family: "MedievalSharp", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p {
+  color: #aecce8;
+  font-family: "Libre Bodoni", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+header {
+  border-bottom: 3px solid #aecce8;
+}
+
+.burger {
+  color: #f8e5c7;
+}
